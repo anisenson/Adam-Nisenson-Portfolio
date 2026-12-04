@@ -73,64 +73,13 @@ h6 {
 
 
 .underline {
-    width: 80px;
-    height: 3px;
-    background-color: var(--accent-color);
-    margin: 0 auto;
+  width: 80px;
+  height: 3px;
+  background-color: var(--accent-color);
+  margin: 0 auto;
 }
 
 
-/* PHP Email Form Messages
-  ------------------------------*/
-.php-email-form .error-message {
-  display: none;
-  background: #df1529;
-  color: #ffffff;
-  text-align: left;
-  padding: 15px;
-  margin-bottom: 24px;
-  font-weight: 600;
-}
-
-.php-email-form .sent-message {
-  display: none;
-  color: #ffffff;
-  background: #059652;
-  text-align: center;
-  padding: 15px;
-  margin-bottom: 24px;
-  font-weight: 600;
-}
-
-.php-email-form .loading {
-  display: none;
-  background: var(--surface-color);
-  text-align: center;
-  padding: 15px;
-  margin-bottom: 24px;
-}
-
-.php-email-form .loading:before {
-  content: "";
-  display: inline-block;
-  border-radius: 50%;
-  width: 24px;
-  height: 24px;
-  margin: 0 10px -6px 0;
-  border: 3px solid var(--accent-color);
-  border-top-color: var(--surface-color);
-  animation: php-email-form-loading 1s linear infinite;
-}
-
-@keyframes php-email-form-loading {
-  0% {
-    transform: rotate(0deg);
-  }
-
-  100% {
-    transform: rotate(360deg);
-  }
-}
 
 /*--------------------------------------------------------------
   # Global Header
@@ -491,6 +440,7 @@ h6 {
   font-size: 13px;
   padding-top: 5px;
 }
+
 /* Footer Navigation */
 /* Footer Navigation */
 #footerNav ul {
@@ -531,7 +481,7 @@ h6 {
   transition: 0.3s;
 }
 
-#footerNav > ul > li > a::before {
+#footerNav>ul>li>a::before {
   content: "";
   position: absolute;
   height: 2px;
@@ -558,7 +508,8 @@ h6 {
 }
 
 #footerNav .active::before {
-  width: 0 !important; /* Prevent underline on active link */
+  width: 0 !important;
+  /* Prevent underline on active link */
 }
 
 
@@ -739,4 +690,343 @@ section,
   font-weight: 700;
   text-transform: uppercase;
   font-family: var(--heading-font);
+}
+
+/* Homepage layout */
+.index-page {
+  color-scheme: dark;
+  --ink: var(--default-color);
+  --muted: #c5c5c5;
+  --accent: var(--accent-color);
+  --line: #343434;
+  --surface: var(--surface-color);
+}
+
+.index-page .main a {
+  color: var(--accent);
+  text-underline-offset: .24em;
+}
+
+.index-page :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+}
+
+.index-page .main h1,
+.index-page .main h2 {
+  margin: 0;
+  line-height: 1.13;
+}
+
+.index-page .main p {
+  margin: 0 0 .8rem;
+}
+
+.index-page .main .container {
+  width: min(1110px, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.index-page .home-about {
+  padding: clamp(3rem, 7vw, 6rem) 0;
+}
+
+.index-page .intro-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+
+.index-page .portrait {
+  order: 1;
+  margin: 0;
+  padding: .8rem;
+  background: #1a1a1a;
+  border-radius: 1.1rem;
+}
+
+.index-page .portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: .55rem;
+}
+
+.index-page .home-label {
+  color: var(--accent);
+  font-size: .79rem;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: .13em;
+}
+
+.index-page .main h1 {
+  font-size: clamp(2.45rem, 6.4vw, 5.1rem);
+  letter-spacing: -.068em;
+  line-height: .99;
+  margin-bottom: 1.15rem;
+}
+
+.index-page .home-summary>p:not(.home-label, .intro-role) {
+  color: var(--muted);
+  max-width: 62ch;
+}
+
+.index-page .home-summary .intro-role {
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 1.15rem;
+}
+
+.index-page .intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.3rem;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.index-page .main .intro-primary {
+  display: inline-block;
+  background: var(--accent);
+  color: #000;
+  text-decoration: none;
+  font-weight: 700;
+  padding: .6rem 1.05rem;
+  border-radius: .35rem;
+}
+
+.index-page .main .intro-primary:hover {
+  background: #57eef3;
+}
+
+.index-page .home-link,
+.index-page .project-links a,
+.index-page .contact-links a {
+  font-weight: 700;
+}
+
+.index-page .home-link:hover,
+.index-page .project-links a:hover,
+.index-page .contact-links a:hover {
+  color: var(--ink);
+}
+
+.index-page .home-section>.container {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+}
+
+.index-page .home-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .6rem 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.4rem;
+}
+
+.index-page .main h2 {
+  font-size: clamp(1.7rem, 3.4vw, 2.55rem);
+  letter-spacing: -.045em;
+}
+
+.resumeprevheader {
+  font-size: 1.16rem;
+}
+
+.index-page .home-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.index-page .home-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  overflow: hidden;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.index-page .home-card:is(:hover, :focus-within) {
+  border-color: var(--accent);
+  box-shadow: 0 .25rem 1.4rem #00d1da20;
+}
+
+.index-page .home-card-body {
+  padding: 1.15rem;
+}
+
+.index-page .home-card h3 {
+  margin-bottom: .55rem;
+}
+
+.index-page .home-card p {
+  color: var(--muted);
+}
+
+.index-page .home-card .detail {
+  font-size: .86rem;
+  margin: 0;
+}
+
+.index-page #resume-preview .home-card {
+  border-top: 3px solid #00d1da;
+}
+
+.index-page .project-card,
+.index-page .project-card .home-card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.index-page .project-card .home-card-body {
+  flex: 1;
+}
+
+.index-page .project-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  border-bottom: 1px solid var(--line);
+}
+
+.index-page .project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem 1rem;
+  margin-top: auto;
+  padding-top: .45rem;
+  font-size: .9rem;
+}
+
+.index-page .contact-links {
+  margin: 1.25rem 0 0;
+  max-width: 34rem;
+}
+
+.index-page .contact-item {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: .25rem 1rem;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.index-page .contact-item dt {
+  font-weight: 700;
+}
+
+.index-page .contact-item dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 800px) {
+  .index-page .intro-layout {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .index-page .home-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .index-page .project-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  }
+
+  .index-page .project-card img {
+    height: 100%;
+    max-height: 220px;
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 590px) {
+  .index-page .main .container {
+    width: calc(100% - 2rem);
+  }
+
+  .index-page .intro-layout,
+  .index-page .contact-item,
+  .index-page .project-card {
+    grid-template-columns: 1fr;
+  }
+
+  .index-page .portrait {
+    width: min(100%, 260px);
+  }
+
+  .index-page .portrait img {
+    aspect-ratio: 1;
+  }
+
+  .index-page .project-card img {
+    height: auto;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .index-page .home-reveal {
+    animation: fade-up .5s ease-out both;
+  }
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.index-page) {
+    scroll-behavior: auto;
+  }
+
+  .index-page *,
+  .index-page *::before {
+    transition: none !important;
+  }
+}
+
+
+.index-page .header .sitename {
+  color: var(--heading-color);
+  font: 700 30px/1 var(--heading-font);
+}
+
+.index-page .mobile-nav-toggle {
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+
+.index-page #footer .social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
+
+.index-page #footer .social-links a {
+  width: auto;
+  gap: .5rem;
+  margin: 0;
+  padding: 0 .95rem;
+  border-radius: 2rem;
+  font-weight: 600;
 }

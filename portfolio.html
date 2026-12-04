@@ -28,33 +28,38 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-  <!-- Page CSS File -->
+
+  <!-- Portfolio Page CSS File -->
   <link href="assets/css/portfolio.css" rel="stylesheet">
 
 </head>
 
 <body class="index-page">
 
-  <header id="header" class="header d-flex align-items-center ">
+  <!--Navbar-->
+  <header id="header" class="header d-flex align-items-center">
     <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
       <a href="index.html" class="logo d-flex align-items-center">
-
-        <h1 class="sitename">Adam Nisenson</h1>
+        <span class="sitename">Adam Nisenson</span>
       </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="aboutme.html">About Me</a></li>
-          <li><a href="resume.html">Resume</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="portfolio.html" class="active">Portfolio</a></li>
-          <li><a href="contact.html">Contact</a></li>
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+        <ul id="home-nav-links">
+          <li>
+            <a href="index.html">Home</a>
+          </li>
+          <li>
+            <a href="resume.html">Resume</a>
+          </li>
+          <li>
+            <a href="portfolio.html" class="active">Portfolio</a>
+          </li>
+          <li>
+            <a href="index.html#contact">Contact</a>
+          </li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        <button type="button" class="mobile-nav-toggle d-xl-none bi bi-list" aria-label="Toggle navigation"
+          aria-controls="home-nav-links" aria-expanded="false"></button>
       </nav>
-
     </div>
   </header>
 
@@ -71,8 +76,9 @@
         <div class="container">
           <div class="row d-flex justify-content-center text-center">
             <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
-              <h1>Website Gallery</h1>
-              <p class="mb-0">   Explore my portfolio of websites and projects, ranging from class assignments to real client work. Each project highlights my skills in design, development, and web technologies. </p>
+              <h1>My Work</h1>
+              <p class="mb-0"> Explore my portfolio of websites and projects, ranging from class assignments to real
+                client work. Each project highlights my skills in design, development, and web technologies. </p>
               <br>
               <div class="underline"></div>
             </div>
@@ -86,29 +92,29 @@
 
 
 
-        <div class="portfolio-search-container text-center my-4">
-          <input type="text" id="portfolioSearchInput" placeholder="Search by project title..."
-            class="portfolio-search-input">
-        </div>
+      <div class="portfolio-search-container text-center my-4">
+        <input type="text" id="portfolioSearchInput" placeholder="Search by project title..."
+          class="portfolio-search-input">
+      </div>
 
 
-        <div class="portfolio-filters p-2">
-          <button class="portfolio-filter-btn active" data-filter="all">All</button>
-          <button class="portfolio-filter-btn" data-filter="Class Websites">Class Websites</button>
-          <button class="portfolio-filter-btn" data-filter="Class Projects">Class Projects</button>
-          <button class="portfolio-filter-btn" data-filter="Client Work">Client Work</button>
-          <button class="portfolio-filter-btn" data-filter="NJIT IS219 Projects">NJIT IS219 Projects</button>
+      <div class="portfolio-filters p-2">
+        <button class="portfolio-filter-btn active" data-filter="all">All</button>
+        <button class="portfolio-filter-btn" data-filter="Class Websites">Class Websites</button>
+        <button class="portfolio-filter-btn" data-filter="Class Projects">Class Projects</button>
+        <button class="portfolio-filter-btn" data-filter="Client Work">Client Work</button>
+        <button class="portfolio-filter-btn" data-filter="NJIT IS219 Projects">NJIT IS219 Projects</button>
 
 
-          <button class="portfolio-sort-btn active" id="sortDateBtn" title="Sort by Date">
-            Date created <i class="bi bi-arrow-down"></i>
-          </button>
+        <button class="portfolio-sort-btn active" id="sortDateBtn" title="Sort by Date">
+          Date created <i class="bi bi-arrow-down"></i>
+        </button>
 
-        </div>
+      </div>
 
-        <div id="portfolioGallery" class="portfolio-gallery">
-          <!-- Projects will be dynamically inserted here -->
-        </div>
+      <div id="portfolioGallery" class="portfolio-gallery">
+        <!-- Projects will be dynamically inserted here -->
+      </div>
 
 
 
@@ -116,74 +122,142 @@
   </main>
 
 
+  <!-- Footer -->
   <footer id="footer" class="footer dark-background">
+
     <div class="container">
-      <h3 class="sitename">Adam Nisenson Personal Portfolio</h3>
+
+      <h3 class="sitename">
+        Adam Nisenson Personal Portfolio
+      </h3>
+
 
       <nav id="footerNav" class="footerNav my-4">
+
         <ul>
+
           <li><a href="index.html">Home</a></li>
-          <li><a href="aboutme.html">About Me</a></li>
+
           <li><a href="resume.html">Resume</a></li>
-          <li><a href="services.html">Services</a></li>
+
+
           <li><a href="portfolio.html" class="active">Portfolio</a></li>
-          <li><a href="contact.html">Contact</a></li>
+
+          <li><a href="index.html#contact">Contact</a></li>
+
         </ul>
+
       </nav>
 
+
       <div class="social-links d-flex justify-content-center">
-        <a href="https://github.com/anisenson" target="_blank"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/adam-nisenson-385349314?trk=people-guest_people_search-card"
-          target="_blank"><i class="bi bi-linkedin"></i></a>
-        <a href="#" target="_blank"><i class="bi bi-twitter-x"></i></a>
-        <a href="https://www.instagram.com/anisenson__?igsh=MWFicHJha2hhcWxhbQ%3D%3D&utm_source=qr" target="_blank"><i
-            class="bi bi-instagram"></i></a>
-        <a href="https://www.facebook.com/share/16MEXthyAF/?mibextid=wwXIfr" target="_blank"><i
-            class="bi bi-facebook"></i></a>
+
+        <a href="https://github.com/anisenson" target="_blank" rel="noopener">
+          <i class="bi bi-github" aria-hidden="true"></i>
+          <span>GitHub</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/adam-nisenson-385349314" target="_blank" rel="noopener">
+          <i class="bi bi-linkedin" aria-hidden="true"></i>
+          <span>LinkedIn</span>
+        </a>
+
+
       </div>
+
 
       <div class="container">
-        <div class="copyright">
-          <span>Copyright</span>
-          <strong class="px-1 sitename">Adam Nisenson</strong>
-          <span>All Rights Reserved</span>
-        </div>
-      </div>
-    </div>
-  </footer>
 
+        <div class="copyright">
+
+          <span>Copyright</span>
+
+          <strong class="px-1 sitename">
+            Adam Nisenson
+          </strong>
+
+          <span>All Rights Reserved</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+  <script>
+    const menuToggle = document.querySelector('.mobile-nav-toggle');
+
+    function setMenuOpen(open) {
+      document.body.classList.toggle('mobile-nav-active', open);
+      menuToggle.classList.toggle('bi-list', !open);
+      menuToggle.classList.toggle('bi-x', open);
+      menuToggle.setAttribute('aria-expanded', String(open));
+    }
+
+    menuToggle.addEventListener('click', () => setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true'));
+    for (const link of document.querySelectorAll('#navmenu a')) {
+      link.addEventListener('click', () => setMenuOpen(false));
+    }
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+        setMenuOpen(false);
+        menuToggle.focus();
+      }
+    });
+
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('home-reveal');
+            observer.unobserve(entry.target);
+          }
+        }
+      }, { threshold: .15 });
+      for (const item of document.querySelectorAll('[data-reveal]')) observer.observe(item);
+    }
+  </script>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+
+    <i class="bi bi-arrow-up-short"></i>
+
+  </a>
+
 
   <!-- Preloader -->
   <div id="preloader"></div>
 
+
   <!-- Vendor JS Files -->
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
   <script src="https://cdn.jsdelivr.net/npm/php-email-form@2.0.0/dist/validate.js"></script>
+
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
   <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
   <script src="https://cdn.jsdelivr.net/npm/purecounterjs@1.1.2/dist/purecounter_vanilla.js"></script>
+
   <script src="https://cdn.jsdelivr.net/npm/waypoints@4.0.1/lib/noframework.waypoints.js"></script>
+
   <script src="https://cdn.jsdelivr.net/npm/swiper@8.4.5/swiper-bundle.min.js"></script>
+
   <script src="https://cdn.jsdelivr.net/npm/glightbox@3.0.0/dist/js/glightbox.min.js"></script>
+
   <script src="https://cdn.jsdelivr.net/npm/imagesloaded@4.1.4/imagesloaded.pkgd.min.js"></script>
+
   <script src="https://cdn.jsdelivr.net/npm/isotope-layout@3.0.7/dist/isotope.pkgd.min.js"></script>
+
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
 
-  <!-- Portfolio JS File -->
   <script src="assets/js/portfolio.js"></script>
-  <!-- Vendor JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Portfolio JS -->
-  <script>
-
-  </script>
 
 </body>
 

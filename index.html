@@ -5,8 +5,8 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>Adam Nisenson Portfolio</title>
-    <meta name="description" content="">
-    <meta name="keywords" content="">
+    <meta name="description"
+        content="Adam Nisenson, Penn State cybersecurity student. Explore his experience, featured projects, and contact information.">
 
     <!-- Favicons -->
     <link href="assets/images/computer icon.png" rel="icon">
@@ -22,88 +22,310 @@
     <!-- CSS Files -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/swiper@8.4.5/swiper-bundle.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/glightbox@3.0.0/dist/css/glightbox.min.css" rel="stylesheet">
 
     <!-- Main CSS File -->
     <link href="assets/css/main.css" rel="stylesheet">
-    <!-- Page CSS File -->
-    <link href="assets/css/index.css" rel="stylesheet">
+
 
 </head>
 
 <body class="index-page">
 
-
+    <!--Navbar-->
+    <header id="header" class="header d-flex align-items-center">
+        <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+            <a href="index.html" class="logo d-flex align-items-center">
+                <span class="sitename">Adam Nisenson</span>
+            </a>
+            <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+                <ul id="home-nav-links">
+                    <li>
+                        <a href="index.html" class="active" aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="resume.html">Resume</a>
+                    </li>
+                    <li>
+                        <a href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li>
+                        <a href="index.html#contact">Contact</a>
+                    </li>
+                </ul>
+                <button type="button" class="mobile-nav-toggle d-xl-none bi bi-list" aria-label="Toggle navigation"
+                    aria-controls="home-nav-links" aria-expanded="false"></button>
+            </nav>
+        </div>
+    </header>
 
     <main class="main">
 
-        <!-- Hero Section -->
-        <section id="hero" class="hero section dark-background">
-            
-            <!-- Mobile background -->
-            <img src="assets/images/background-phone.jpg" alt="Mobile Background" class="bg-img mobile-bg"
-                data-aos="fade-in">
-                
-            <!-- Desktop background -->
-            <img src="assets/images/background.jpg" alt="Background" class="bg-img desktop-bg" data-aos="fade-in">
+        <!--About Me-->
+        <section id="about" class="home-about" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="intro-layout">
+                    <figure class="portrait">
+                        <img src="assets/images/adam-professional.jpg" alt="Adam Nisenson" width="240" height="240">
+                    </figure>
+                    <div class="home-summary">
+                        <p class="home-label">About Me</p>
+                        <h1 id="about-heading">Adam Nisenson</h1>
+                        <p class="intro-role">Penn State Cybersecurity Student</p>
+                        <p>I’m a sophomore at Penn State University studying Cybersecurity Analytics and Operations. I’m
+                            interested in cybersecurity, IT, and software development. I have over three years of web development experience, along with experience in programming
+                            and hands-on cybersecurity projects.
 
-            
+                        </p>
+                        <p>  Through my coursework and projects, I’ve enjoyed
+                            building websites, troubleshooting technical problems, and working with others to turn ideas
+                            into something people can use. I am eager to learn, contribute to a team, and gain practical
+                            experience in the tech industry
+                        </p>
 
-
-            <div class="container text-center" data-aos="zoom-out" data-aos-delay="100">
-                <h2>Adam Nisenson</h2>
-                <p>I'm a <span class="typed"
-                        data-typed-items="Cybersecurity Specialist, Web Developer, Computer Programmer"></span></p>
-
-                <!-- Navigation Links -->
-                <div class="hero-nav my-5">
-                    <ul>
-                        <li><a href="aboutme.html">About Me</a></li>
-                        <li><a href="resume.html">Resume</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-
-                <!-- Social Links -->
-                <div class="social-links">
-                    <a href="https://github.com/anisenson" target="_blank"><i class="bi bi-github"></i></a>
-                    <a href="https://www.linkedin.com/in/adam-nisenson-385349314?trk=people-guest_people_search-card"
-                        target="_blank"><i class="bi bi-linkedin"></i></a>
-                    <a href="#" target="_blank"><i class="bi bi-twitter-x"></i></a>
-                    <a href="https://www.instagram.com/anisenson__?igsh=MWFicHJha2hhcWxhbQ%3D%3D&utm_source=qr" target="_blank"><i class="bi bi-instagram"></i></a>
-                    <a href="https://www.facebook.com/share/16MEXthyAF/?mibextid=wwXIfr" target="_blank"><i class="bi bi-facebook"></i></a>
+                        <div class="intro-actions">
+                            <a class="intro-primary" href="resume.html">View Resume</a>
+                            <a class="home-link" href="#portfolio-preview">See Featured Projects ↓</a>
+                        </div>
+                    </div>
                 </div>
             </div>
-
         </section>
-        <!-- /Hero Section -->
 
+        <!--Resume Preview-->
+        <section id="resume-preview" class="home-section" aria-labelledby="resume-heading">
+            <div class="container">
+                <div class="home-section-head" data-reveal>
+                    <h2 id="resume-heading">Resume Highlights</h2>
+                    <a class="home-link" href="resume.html">View Full Resume</a>
+                </div>
+                <div class="home-grid">
+                    <article class="home-card home-card-body" data-reveal>
+                        <h3 class="resumeprevheader">Penn State</h3>
+                        <p>B.S. in Cybersecurity Analytics and Operations</p>
+                        <p class="detail">Expected May 2029 · Dean’s List, Spring 2026</p>
+                    </article>
+                    <article class="home-card home-card-body" data-reveal>
+                        <h3 class="resumeprevheader">Learning Assistant</h3>
+                        <p>Help students debug code and give feedback on programming assignments.</p>
+                        <p class="detail">Penn State · Aug 2026–Present</p>
+                    </article>
+                    <article class="home-card home-card-body" data-reveal>
+                        <h3 class="resumeprevheader">Web Designer and Developer</h3>
+                        <p>Designed and developed professional, responsive websites for multiple clients</p>
+                        <p class="detail">Freelance · March 2022–Present</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!--Portfolio Preview-->
+        <section id="portfolio-preview" class="home-section" aria-labelledby="portfolio-heading">
+            <div class="container">
+                <div class="home-section-head" data-reveal>
+                    <h2 id="portfolio-heading">Featured Projects</h2>
+                    <a class="home-link" href="portfolio.html">View Full Portfolio</a>
+                </div>
+                <div class="home-grid">
+                    <article class="home-card project-card" data-reveal>
+                        <img src="assets/images/gallery/superior-painting.jpg"
+                            alt="Superior Painting website screenshot" loading="lazy">
+                        <div class="home-card-body">
+                            <h3>Superior Painting</h3>
+                            <p>A client project for a local painting company showcasing their services and projects.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/anisenson/Superior-Painting"
+                                    aria-label="View code for Superior Painting">View Code</a>
+                                <a href="https://superiorpaintingnj.com/"
+                                    aria-label="Live demo for Superior Painting">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="home-card project-card" data-reveal>
+                        <img src="assets/images/gallery/apcsa.png" alt="Marlboro AP CSA website screenshot"
+                            loading="lazy">
+                        <div class="home-card-body">
+                            <h3>Marlboro AP CSA</h3>
+                            <p>A client project for Marlboro High School&#x27;s AP Computer Science A course, featuring
+                                course materials, study tools and resources.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/anisenson/AP-CSA-Marlboro-Tech"
+                                    aria-label="View code for Marlboro AP CSA">View Code</a>
+                                <a href="https://www.mrhsteched.com/pages/AP_CSA/index.HTML"
+                                    aria-label="Live demo for Marlboro AP CSA">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="home-card project-card" data-reveal>
+                        <img src="assets/images/gallery/full-on-events.png" alt="Full On Events website screenshot"
+                            loading="lazy">
+                        <div class="home-card-body">
+                            <h3>Full On Events</h3>
+                            <p>A client project for an event planning company, showcasing events, services and contact
+                                information.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/anisenson/Full-On-Events"
+                                    aria-label="View code for Full On Events">View Code</a>
+                                <a href="https://anisenson.github.io/Full-On-Events/"
+                                    aria-label="Live demo for Full On Events">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!--Contact-->
+        <section id="contact" class="home-section" aria-labelledby="contact-heading" data-reveal>
+            <div class="container">
+                <h2 id="contact-heading">Contact</h2>
+                <dl class="contact-links">
+                    <div class="contact-item">
+                        <dt>Best way to reach me</dt>
+                        <dd><a href="mailto:adamjn524@gmail.com">adamjn524@gmail.com</a></dd>
+                    </div>
+                    <div class="contact-item">
+                        <dt>School Email</dt>
+                        <dd><a href="mailto:ajn6049@psu.edu">ajn6049@psu.edu</a></dd>
+                    </div>
+                    <div class="contact-item">
+                        <dt>Phone</dt>
+                        <dd><a href="tel:+17322072524">732-207-2524</a></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
 
     </main>
 
+    <!-- Footer -->
+    <footer id="footer" class="footer dark-background">
+
+        <div class="container">
+
+            <h3 class="sitename">
+                Adam Nisenson Personal Portfolio
+            </h3>
+
+
+            <nav id="footerNav" class="footerNav my-4">
+
+                <ul>
+
+                    <li><a href="index.html" class="active">Home</a></li>
+
+                    <li><a href="resume.html">Resume</a></li>
+
+
+                    <li><a href="portfolio.html">Portfolio</a></li>
+
+                    <li><a href="index.html#contact">Contact</a></li>
+
+                </ul>
+
+            </nav>
+
+
+            <div class="social-links d-flex justify-content-center">
+
+                <a href="https://github.com/anisenson" target="_blank" rel="noopener">
+                    <i class="bi bi-github" aria-hidden="true"></i>
+                    <span>GitHub</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/adam-nisenson-385349314" target="_blank" rel="noopener">
+                    <i class="bi bi-linkedin" aria-hidden="true"></i>
+                    <span>LinkedIn</span>
+                </a>
+
+
+            </div>
+
+
+            <div class="container">
+
+                <div class="copyright">
+
+                    <span>Copyright</span>
+
+                    <strong class="px-1 sitename">
+                        Adam Nisenson
+                    </strong>
+
+                    <span>All Rights Reserved</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+    <script>
+        const menuToggle = document.querySelector('.mobile-nav-toggle');
+
+        function setMenuOpen(open) {
+            document.body.classList.toggle('mobile-nav-active', open);
+            menuToggle.classList.toggle('bi-list', !open);
+            menuToggle.classList.toggle('bi-x', open);
+            menuToggle.setAttribute('aria-expanded', String(open));
+        }
+
+        menuToggle.addEventListener('click', () => setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true'));
+        for (const link of document.querySelectorAll('#navmenu a')) {
+            link.addEventListener('click', () => setMenuOpen(false));
+        }
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+                setMenuOpen(false);
+                menuToggle.focus();
+            }
+        });
+
+        if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const observer = new IntersectionObserver(entries => {
+                for (const entry of entries) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('home-reveal');
+                        observer.unobserve(entry.target);
+                    }
+                }
+            }, { threshold: .15 });
+            for (const item of document.querySelectorAll('[data-reveal]')) observer.observe(item);
+        }
+    </script>
 
     <!-- Scroll Top -->
-    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
-            class="bi bi-arrow-up-short"></i></a>
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+        <i class="bi bi-arrow-up-short"></i>
+    </a>
+
 
     <!-- Preloader -->
     <div id="preloader"></div>
 
+
     <!-- Vendor JS Files -->
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
     <script src="https://cdn.jsdelivr.net/npm/php-email-form@2.0.0/dist/validate.js"></script>
+
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
     <script src="https://cdn.jsdelivr.net/npm/purecounterjs@1.1.2/dist/purecounter_vanilla.js"></script>
+
     <script src="https://cdn.jsdelivr.net/npm/waypoints@4.0.1/lib/noframework.waypoints.js"></script>
+
     <script src="https://cdn.jsdelivr.net/npm/swiper@8.4.5/swiper-bundle.min.js"></script>
+
     <script src="https://cdn.jsdelivr.net/npm/glightbox@3.0.0/dist/js/glightbox.min.js"></script>
+
     <script src="https://cdn.jsdelivr.net/npm/imagesloaded@4.1.4/imagesloaded.pkgd.min.js"></script>
+
     <script src="https://cdn.jsdelivr.net/npm/isotope-layout@3.0.7/dist/isotope.pkgd.min.js"></script>
+
 
     <!-- Main JS File -->
     <script src="assets/js/main.js"></script>
